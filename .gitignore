@@ -1,0 +1,21 @@
+# Private project data and generated files
+recipient_mapping.csv
+project.json
+Generated/
+Leaked/
+Reports/
+
+# Local source documents
+*.txt
+!README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Private recipient input lists (keep the public sample tracked)
+senders.csv
