@@ -1,6 +1,8 @@
 # TraceGuard V1 (Local CLI Prototype)
 
-TraceGuard V1 is an offline Python command-line prototype for generating recipient-specific **plain-text (`.txt`) copies** and checking a leaked TXT file against the private recipient mapping.
+TraceGuard is a lightweight, locally operated document leak attribution tool designed to help identify the potential source of leaked confidential text documents.
+
+It generates uniquely fingerprinted copies of a document for individual recipients by embedding recipient-specific patterns through whitespace variations. When a document leak occurs, TraceGuard analyses the leaked text and compares its fingerprint against stored recipient records to identify a potential match..
 
 > **Prototype warning:** This is an experimental whitespace fingerprint demonstration, not production-grade leak attribution or a security product. A fingerprint match is an investigative lead, not proof of who disclosed a document.
 
